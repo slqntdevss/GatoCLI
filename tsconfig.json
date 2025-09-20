@@ -1,0 +1,11 @@
+{
+	"compilerOptions": {
+		"module": "NodeNext",
+		"moduleResolution": "NodeNext",
+		"target": "es2020",
+		"sourceMap": true,
+		"outDir": "output",
+		"strict": true
+	},
+	"include": ["src/**/*"]
+}
